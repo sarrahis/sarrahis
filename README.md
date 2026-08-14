@@ -26,3 +26,4 @@ Developed an interactive Power BI dashboard analysing retail sales trends, regio
 
 Email: sarahadddad@outlook.com
 LinkedIn: www.linkedin.com/in/sara-haddad1
+Phone Number: +966 535318161
