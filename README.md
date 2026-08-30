@@ -12,7 +12,7 @@ Artificial Intelligence and Computer Science graduate from the University of Bir
 
 ## Projects
 
-**[Pothole Detection and Metric Measurement Using YOLOv8 Instance Segmentation and Planar Homography](link-to-repo)**
+**[Pothole Detection and Metric Measurement Using YOLOv8 Instance Segmentation and Planar Homography]([link-to-repo](https://github.com/sarrahis/pothole-measurement-yolo-homography))**
 Designed and evaluated an end-to-end computer vision system that combines YOLOv8 instance segmentation with planar homography to estimate pothole area in metric units from monocular images. Achieved a mean IoU of 0.65 and deployed the system as a web application using FastAPI and Docker.
 
 ## Education
